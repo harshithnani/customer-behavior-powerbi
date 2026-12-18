@@ -4,8 +4,6 @@ An interactive Power BI dashboard that analyses customer data to understand who 
 
 > Portfolio project using [describe source: e.g. a public Kaggle dataset]. It contains no real customer data.
 
-## Preview
-![Dashboard overview](screenshots/dashboard_overview.png)
 
 ## Business questions answered
 - Who are the customers (age, gender, location, income group)?
@@ -21,10 +19,9 @@ An interactive Power BI dashboard that analyses customer data to understand who 
 - Custom layout, colour theme and navigation
 
 ## Key insights
-<!-- Replace with your real findings, for example: -->
-- [Insight 1: e.g. the 25-34 age group contributes N% of total spend]
-- [Insight 2: e.g. one segment buys more often but spends less per order]
-- [Recommendation: e.g. target the high-value segment with a loyalty offer]
+- [Insight 1: the 25-34 age group contributes 1028 Order purchase]
+- [Insight 2: Accessories segment buys more often but spends less per order]
+- [Recommendation: target the Clothing segment with a loyalty offer]
 
 ## Data quality notes
 <!-- Keep only what is true for your dataset. -->
@@ -57,4 +54,4 @@ Avg Spend per Customer = DIVIDE([Total Spend], [Total Customers])
 2. Open the `.pbix` file. If asked, point the data source to the file in `data/`.
 
 ## Author
-[Your name] · [LinkedIn link]
+[Harshith P]
